@@ -1,0 +1,10 @@
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\bin\x64\Debug\PC_Config_Builder.exe.config
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\bin\x64\Debug\PC_Config_Builder.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\bin\x64\Debug\PC_Config_Builder.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.csproj.AssemblyReference.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.Properties.Resources.resources
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.csproj.GenerateResource.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.csproj.CoreCompileInputs.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.exe.config

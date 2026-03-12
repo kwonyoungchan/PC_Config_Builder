@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectConfig>
+  <Metadata>
+    <ProjectName>NewProject</ProjectName>
+    <Description>dd</Description>
+    <Version>NewProject_20260312</Version>
+    <BuildDate>2026-03-12 21:48:21</BuildDate>
+  </Metadata>
+  <Groups>
+    <Group Name="new_group1" Description="" Color="LightBlue">
+      <PcNodes>
+        <PcNode Name="AAA" IpAddress="192.168.1.101">
+          <Endpoints>
+            <Endpoint Name="BBB" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002" />
+          </Endpoints>
+        </PcNode>
+      </PcNodes>
+    </Group>
+    <Group Name="new_group2" Description="" Color="Gray">
+      <PcNodes>
+        <PcNode Name="BBB" IpAddress="192.168.1.200">
+          <Endpoints>
+            <Endpoint Name="AAA" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.101" RecvPort="5002" SendPort="5001" />
+          </Endpoints>
+        </PcNode>
+      </PcNodes>
+    </Group>
+  </Groups>
+</ProjectConfig>
