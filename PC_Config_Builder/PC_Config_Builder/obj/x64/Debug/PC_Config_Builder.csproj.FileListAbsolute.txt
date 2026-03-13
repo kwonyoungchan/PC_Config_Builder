@@ -8,3 +8,4 @@ C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_B
 C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.exe
 C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.pdb
 C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.exe.config
+C:\Users\ycKwon\Documents\GitHub\PC_Config_Builder\PC_Config_Builder\PC_Config_Builder\obj\x64\Debug\PC_Config_Builder.Views.MainForm.resources

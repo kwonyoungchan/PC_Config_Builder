@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectConfig>
+  <Metadata>
+    <ProjectName>Simulator_Stress_Test</ProjectName>
+    <Description>UI 가로/세로 스크롤 및 대규모 비동기 Ping 테스트용 데이터</Description>
+    <Version>v1.0.0</Version>
+    <BuildDate>2026-03-13 14:00:00</BuildDate>
+  </Metadata>
+  <Groups>
+    
+    <Group Name="AH-1S_Flight_Dynamics" Description="Flight Dynamics" Color="LightBlue">
+      <PcNodes>
+        <PcNode Name="Dynamics_Main" IpAddress="192.168.1.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Dynamics_Sub1" IpAddress="192.168.1.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Dynamics_Sub2" IpAddress="192.168.1.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Rotor_Calc_1" IpAddress="192.168.1.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Rotor_Calc_2" IpAddress="192.168.1.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Aero_Model_1" IpAddress="192.168.1.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Aero_Model_2" IpAddress="192.168.1.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="FCS_Primary" IpAddress="192.168.1.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="FCS_Backup" IpAddress="192.168.1.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Dynamics_Log" IpAddress="192.168.1.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.1.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="JSBSim_Engine" Description="Physics Engine" Color="LightGreen">
+      <PcNodes>
+        <PcNode Name="JSBSim_Core" IpAddress="192.168.2.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Worker1" IpAddress="192.168.2.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Worker2" IpAddress="192.168.2.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Worker3" IpAddress="192.168.2.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Worker4" IpAddress="192.168.2.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Data_1" IpAddress="192.168.2.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Data_2" IpAddress="192.168.2.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Terrain_Cache_1" IpAddress="192.168.2.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Terrain_Cache_2" IpAddress="192.168.2.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="JSBSim_Monitor" IpAddress="192.168.2.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.2.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Unreal_Visual_Front" Description="Front Visuals" Color="Gray">
+      <PcNodes>
+        <PcNode Name="UE_Front_Master" IpAddress="192.168.3.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Proj1" IpAddress="192.168.3.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Proj2" IpAddress="192.168.3.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Proj3" IpAddress="192.168.3.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Render1" IpAddress="192.168.3.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Render2" IpAddress="192.168.3.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Render3" IpAddress="192.168.3.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Blend1" IpAddress="192.168.3.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Blend2" IpAddress="192.168.3.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Front_Sync" IpAddress="192.168.3.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.3.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Unreal_Visual_Left" Description="Left Visuals" Color="Gray">
+      <PcNodes>
+        <PcNode Name="UE_Left_Master" IpAddress="192.168.4.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Proj1" IpAddress="192.168.4.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Proj2" IpAddress="192.168.4.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Proj3" IpAddress="192.168.4.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Render1" IpAddress="192.168.4.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Render2" IpAddress="192.168.4.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Render3" IpAddress="192.168.4.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Blend1" IpAddress="192.168.4.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Blend2" IpAddress="192.168.4.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Left_Sync" IpAddress="192.168.4.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.4.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Unreal_Visual_Right" Description="Right Visuals" Color="Gray">
+      <PcNodes>
+        <PcNode Name="UE_Right_Master" IpAddress="192.168.5.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Proj1" IpAddress="192.168.5.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Proj2" IpAddress="192.168.5.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Proj3" IpAddress="192.168.5.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Render1" IpAddress="192.168.5.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Render2" IpAddress="192.168.5.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Render3" IpAddress="192.168.5.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Blend1" IpAddress="192.168.5.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Blend2" IpAddress="192.168.5.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UE_Right_Sync" IpAddress="192.168.5.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.5.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Instructor_Station" Description="IOS" Color="Orange">
+      <PcNodes>
+        <PcNode Name="IOS_Main_Console" IpAddress="192.168.6.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Map_Display" IpAddress="192.168.6.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Fault_Inject" IpAddress="192.168.6.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Weather_Ctrl" IpAddress="192.168.6.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Record_Sys" IpAddress="192.168.6.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Playback_Sys" IpAddress="192.168.6.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Tactical_1" IpAddress="192.168.6.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Tactical_2" IpAddress="192.168.6.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Briefing_RM" IpAddress="192.168.6.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="IOS_Debriefing" IpAddress="192.168.6.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.6.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="UDP_Relay_Servers" Description="Comm Relay" Color="Yellow">
+      <PcNodes>
+        <PcNode Name="UDP_Router_1" IpAddress="192.168.7.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Router_2" IpAddress="192.168.7.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Switch_A" IpAddress="192.168.7.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Switch_B" IpAddress="192.168.7.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Gateway_1" IpAddress="192.168.7.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Gateway_2" IpAddress="192.168.7.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Bridge_1" IpAddress="192.168.7.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Bridge_2" IpAddress="192.168.7.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Multicast_A" IpAddress="192.168.7.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="UDP_Multicast_B" IpAddress="192.168.7.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.7.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Audio_Comm_System" Description="Audio and Intercom" Color="Purple">
+      <PcNodes>
+        <PcNode Name="Audio_Main_Mixer" IpAddress="192.168.8.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Radio_Sim_UHF" IpAddress="192.168.8.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Radio_Sim_VHF" IpAddress="192.168.8.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Radio_Sim_FM" IpAddress="192.168.8.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Intercom_Pilot" IpAddress="192.168.8.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Intercom_Copilot" IpAddress="192.168.8.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Env_Noise_Gen1" IpAddress="192.168.8.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Env_Noise_Gen2" IpAddress="192.168.8.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Warning_Tone_Gen" IpAddress="192.168.8.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Audio_Logger" IpAddress="192.168.8.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.8.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Database_Logging" Description="DB Servers" Color="DarkBlue">
+      <PcNodes>
+        <PcNode Name="DB_Master" IpAddress="192.168.9.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="DB_Slave_1" IpAddress="192.168.9.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="DB_Slave_2" IpAddress="192.168.9.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Log_Collector_A" IpAddress="192.168.9.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Log_Collector_B" IpAddress="192.168.9.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Event_Tracker_1" IpAddress="192.168.9.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Event_Tracker_2" IpAddress="192.168.9.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Telemetry_Server" IpAddress="192.168.9.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Backup_NAS_1" IpAddress="192.168.9.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Backup_NAS_2" IpAddress="192.168.9.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.9.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+    <Group Name="Control_Loading" Description="CLS" Color="Brown">
+      <PcNodes>
+        <PcNode Name="CLS_Master_Ctrl" IpAddress="192.168.10.101"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Cyclic_Force_Node" IpAddress="192.168.10.102"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Collective_Force" IpAddress="192.168.10.103"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Pedal_Force_Node" IpAddress="192.168.10.104"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Vibration_Gen_1" IpAddress="192.168.10.105"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Vibration_Gen_2" IpAddress="192.168.10.106"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Motion_Platform_X" IpAddress="192.168.10.107"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Motion_Platform_Y" IpAddress="192.168.10.108"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Motion_Platform_Z" IpAddress="192.168.10.109"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+        <PcNode Name="Motion_Safety_Mon" IpAddress="192.168.10.110"><Endpoints><Endpoint Name="EP1" Direction="Duplex" IsLoopback="false" IpAddress="192.168.10.200" RecvPort="5001" SendPort="5002"/></Endpoints></PcNode>
+      </PcNodes>
+    </Group>
+
+  </Groups>
+</ProjectConfig>

@@ -7,10 +7,7 @@ namespace PC_Config_Builder.Views
 {
     public partial class NewProjectForm : Form
     {
-        // 완료 시 메인 폼으로 전달될 완성된 설정 객체
         public ProjectConfig CreatedConfig { get; private set; }
-
-        // 그룹 자동 네이밍을 위한 카운터
         private int groupCounter = 1;
 
         public NewProjectForm()
@@ -18,18 +15,25 @@ namespace PC_Config_Builder.Views
             InitializeComponent();
             SetupDataGridView();
 
-            // 초기 그룹 1개 기본 추가
+            // 초기 그룹 1개 기본 추가 (Color.LightBlue를 넘기더라도 내부에서 Hex로 자동 변환됨)
             AddGroupRow($"new_group{groupCounter++}", Color.LightBlue);
         }
 
         private void SetupDataGridView()
         {
-            // DataGridView 컬럼 동적 구성 (코드에서 구성하는 것이 관리가 편합니다)
+            // [수정 1] 표 꽉 채우기 및 헤더 스타일 (볼드, 중앙 정렬)
+            dgvGroups.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvGroups.ColumnHeadersDefaultCellStyle.Font = new Font("맑은 고딕", 10F, FontStyle.Bold);
+            dgvGroups.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
+            // 셀 내용들도 깔끔하게 중앙 정렬
+            dgvGroups.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
             dgvGroups.Columns.Add(new DataGridViewTextBoxColumn
             {
                 Name = "ColName",
                 HeaderText = "그룹 이름",
-                Width = 200,
+                FillWeight = 50, // 비율 설정
                 SortMode = DataGridViewColumnSortMode.NotSortable
             });
 
@@ -37,20 +41,28 @@ namespace PC_Config_Builder.Views
             {
                 Name = "ColColor",
                 HeaderText = "색상 설정",
-                Width = 120,
+                FillWeight = 30, // 비율 설정
                 FlatStyle = FlatStyle.Flat,
                 SortMode = DataGridViewColumnSortMode.NotSortable
             });
 
-            dgvGroups.Columns.Add(new DataGridViewButtonColumn
+            // [수정 2] 삭제 버튼 강조 (빨간 배경, 흰색 볼드체 X)
+            DataGridViewButtonColumn deleteCol = new DataGridViewButtonColumn
             {
                 Name = "ColDelete",
                 HeaderText = "삭제",
-                Width = 80,
+                FillWeight = 20, // 비율 설정
                 Text = "X",
                 UseColumnTextForButtonValue = true,
                 FlatStyle = FlatStyle.Flat
-            });
+            };
+            deleteCol.DefaultCellStyle.BackColor = Color.Crimson;
+            deleteCol.DefaultCellStyle.ForeColor = Color.White;
+            deleteCol.DefaultCellStyle.SelectionBackColor = Color.Crimson; // 클릭/선택 시에도 빨간색 유지
+            deleteCol.DefaultCellStyle.SelectionForeColor = Color.White;
+            deleteCol.DefaultCellStyle.Font = new Font("맑은 고딕", 10F, FontStyle.Bold);
+
+            dgvGroups.Columns.Add(deleteCol);
         }
 
         private void AddGroupRow(string name, Color color)
@@ -60,10 +72,12 @@ namespace PC_Config_Builder.Views
 
             row.Cells["ColName"].Value = name;
 
-            // 색상 컬럼 초기화 (배경색으로 힌트 표시)
+            // [수정 3] 색상 텍스트를 ColorName 대신 항상 Hex 코드(#...)로 변환하여 삽입
+            string hexColor = ColorTranslator.ToHtml(color);
+
             row.Cells["ColColor"].Style.BackColor = color;
             row.Cells["ColColor"].Style.SelectionBackColor = color;
-            row.Cells["ColColor"].Value = ColorTranslator.ToHtml(color); // Hex 텍스트 보관
+            row.Cells["ColColor"].Value = hexColor;
         }
 
         private void BtnAddGroup_Click(object sender, EventArgs e)
@@ -82,15 +96,24 @@ namespace PC_Config_Builder.Views
             {
                 using (ColorDialog cd = new ColorDialog())
                 {
-                    // 기존 색상 유지하여 팝업
+                    // 기존 셀의 Hex 문자열을 다시 Color 객체로 파싱하여 초기값 설정
                     string hexColor = dgvGroups.Rows[e.RowIndex].Cells["ColColor"].Value.ToString();
-                    cd.Color = ColorTranslator.FromHtml(hexColor);
+                    try
+                    {
+                        cd.Color = ColorTranslator.FromHtml(hexColor);
+                    }
+                    catch
+                    {
+                        cd.Color = Color.White; // 파싱 실패 시 기본값
+                    }
 
                     if (cd.ShowDialog() == DialogResult.OK)
                     {
+                        // 새로 선택한 색상을 Hex 코드로 변환하여 다시 저장
+                        string newHexColor = ColorTranslator.ToHtml(cd.Color);
                         dgvGroups.Rows[e.RowIndex].Cells["ColColor"].Style.BackColor = cd.Color;
                         dgvGroups.Rows[e.RowIndex].Cells["ColColor"].Style.SelectionBackColor = cd.Color;
-                        dgvGroups.Rows[e.RowIndex].Cells["ColColor"].Value = ColorTranslator.ToHtml(cd.Color);
+                        dgvGroups.Rows[e.RowIndex].Cells["ColColor"].Value = newHexColor;
                     }
                 }
             }

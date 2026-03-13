@@ -3,36 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|c:\\users\\yckwon\\documents\\github\\pc_config_builder\\pc_config_builder\\pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\models\\projectmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\models\\projectmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|c:\\users\\yckwon\\documents\\github\\pc_config_builder\\pc_config_builder\\pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\controls\\endpointrowcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\controls\\endpointrowcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\controls\\endpointrowcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\managers\\validationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\managers\\validationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\controls\\pccardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -51,28 +71,8 @@
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\startform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\views\\newprojectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\views\\newprojectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\managers\\validationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\managers\\validationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\managers\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\managers\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\models\\projectmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|solutionrelative:pc_config_builder\\models\\projectmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FD4B3E7B-B0BA-410D-843F-2B45271D2B68}|PC_Config_Builder\\PC_Config_Builder.csproj|C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\pc_config_builder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -86,59 +86,61 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 18,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\MainForm.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\MainForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAswHsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:26:49.538Z"
+              "WhenOpened": "2026-03-12T12:26:49.538Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "MainForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.Designer.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\MainForm.Designer.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.Designer.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\MainForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAHMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:26:37.875Z"
+              "WhenOpened": "2026-03-12T12:26:37.875Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "EndpointRowControl.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T12:22:49.641Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "EndpointRowControl.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\EndpointRowControl.Designer.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\EndpointRowControl.Designer.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\EndpointRowControl.Designer.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\Controls\\EndpointRowControl.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T12:22:36.217Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "EndpointRowControl.cs [\uB514\uC790\uC778]",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\EndpointRowControl.cs",
@@ -149,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "PcCardControl.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\PcCardControl.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\PcCardControl.cs",
@@ -161,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "PcCardControl.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\PcCardControl.Designer.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\PcCardControl.Designer.cs",
@@ -173,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "PcCardControl.cs [\uB514\uC790\uC778]",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\Controls\\PcCardControl.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\Controls\\PcCardControl.cs",
@@ -184,19 +186,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 4,
               "Title": "NewProjectForm.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\NewProjectForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\NewProjectForm.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\NewProjectForm.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\NewProjectForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T12:14:51.922Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 6,
               "Title": "NewProjectForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\NewProjectForm.Designer.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\NewProjectForm.Designer.cs",
@@ -208,7 +210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
               "Title": "NewProjectForm.cs [\uB514\uC790\uC778]",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\NewProjectForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\NewProjectForm.cs",
@@ -219,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "StartForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\StartForm.Designer.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\StartForm.Designer.cs",
@@ -231,16 +233,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "StartForm.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\StartForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\StartForm.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\StartForm.cs",
               "RelativeToolTip": "PC_Config_Builder\\Views\\StartForm.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAqwEIAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCgAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:04:12.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T12:04:12.113Z"
             },
             {
               "$type": "Document",
@@ -256,18 +257,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "MainForm.cs [\uB514\uC790\uC778]",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\MainForm.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\MainForm.cs [\uB514\uC790\uC778]",
               "RelativeToolTip": "PC_Config_Builder\\Views\\MainForm.cs [\uB514\uC790\uC778]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:02:29.139Z"
+              "WhenOpened": "2026-03-12T12:02:29.139Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "StartForm.cs [\uB514\uC790\uC778]",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Views\\StartForm.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Views\\StartForm.cs",
@@ -278,19 +280,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 12,
               "Title": "ValidationManager.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Managers\\ValidationManager.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Managers\\ValidationManager.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Managers\\ValidationManager.cs",
               "RelativeToolTip": "PC_Config_Builder\\Managers\\ValidationManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T12:02:11.069Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "ConfigManager.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Managers\\ConfigManager.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Managers\\ConfigManager.cs",
@@ -302,15 +304,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 0,
               "Title": "ProjectModels.cs",
               "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Models\\ProjectModels.cs",
               "RelativeDocumentMoniker": "PC_Config_Builder\\Models\\ProjectModels.cs",
               "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Config_Builder\\PC_Config_Builder\\PC_Config_Builder\\Models\\ProjectModels.cs",
               "RelativeToolTip": "PC_Config_Builder\\Models\\ProjectModels.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAGAAAAAAAAAAAAA9wGgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:01:21.043Z"
+              "WhenOpened": "2026-03-12T12:01:21.043Z",
+              "EditorCaption": ""
             }
           ]
         }
